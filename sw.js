@@ -2,7 +2,7 @@
 // Höj VERSION vid varje ändring som publiceras. Då hämtas alla filer på nytt.
 // Sparade lopp ligger i IndexedDB och berörs aldrig av den här filen.
 const PREFIX = 'kristians-kusar-';
-const VERSION = `${PREFIX}3`;
+const VERSION = `${PREFIX}4`;
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'logic.js', 'colors.js', 'storage.js', 'backup.js', 'chart.js', 'files.js', 'xlsx.js',
   'manifest.webmanifest', 'icons/icon-48.png', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/logo.svg'];
 
