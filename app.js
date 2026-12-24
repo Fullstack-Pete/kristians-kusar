@@ -29,7 +29,8 @@ function show(...kids) {
   app.replaceChildren(...kids);
   scrollTo(0, 0);
 }
-const bar = (title, sub, back) => h('header', { className: 'bar' },
+const bar = (title, sub, back) => h('header', { className: back === undefined ? 'bar home' : 'bar' },
+  h('img', { className: 'logo', src: 'icons/logo.svg', alt: '' }),
   back !== undefined && h('a', { className: 'back', href: `#/${back}`, 'aria-label': 'Tillbaka' }, '‹'),
   h('div', {}, h('h1', {}, title), sub && h('p', {}, sub)));
 
